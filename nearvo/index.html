@@ -3,6 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="apple-itunes-app" content="app-id=6807943816">
   <title>Nearvo — One Question a Day for Couples</title>
   <meta name="description" content="The two of you get the same question each day. Neither sees the other&#x27;s answer until you&#x27;ve written your own — so you get what they actually think, not a reply to what you said.">
   <link rel="canonical" href="https://bakerventuresstudio.com/nearvo/">
@@ -40,6 +41,20 @@
     .benefit b { display: block; }
     ol.how { padding-left: 22px; }
     ol.how li { margin: 10px 0; }
+  
+    .topbar { position: sticky; top: 0; z-index: 20; background: rgba(255,255,255,.96);
+               backdrop-filter: blur(8px); border-bottom: 1px solid #eee;
+               margin: -32px -20px 24px; padding: 12px 20px;
+               display: flex; align-items: center; justify-content: space-between; gap: 12px; }
+    .topbar-brand { font-weight: 800; font-size: 16px; color: #1a1a1a; text-decoration: none; }
+    .topbar-dl { display: inline-block; background: #C9536B; color: #fff !important;
+                  font-weight: 700; font-size: 14px; padding: 10px 18px; border-radius: 999px;
+                  text-decoration: none; white-space: nowrap; box-shadow: 0 2px 8px rgba(0,0,0,.12); }
+    .topbar-dl:hover { opacity: .92; }
+    .cta { display: inline-block; background: #C9536B; color: #fff !important; font-weight: 700;
+            font-size: 18px; padding: 16px 30px; border-radius: 12px; text-decoration: none;
+            margin: 6px 0; box-shadow: 0 4px 14px rgba(0,0,0,.14); }
+    .cta:hover { opacity: .92; }
   </style>
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="Nearvo">
@@ -122,10 +137,14 @@
 </script>
 </head>
 <body>
+  <div class="topbar"><a class="topbar-brand" href="/nearvo/">Nearvo</a><a class="topbar-dl" href="https://apps.apple.com/us/app/nearvo-daily-couple-question/id6807943816">Download on the App Store</a></div>
+
   <div class="hero">
     <h1>One question a day. You both answer. Then you both see.</h1>
     <p class="sub">Nearvo gives the two of you the same question each day — and neither of you can read the other&#x27;s answer until you&#x27;ve written your own.</p>
-    <p class="meta" style="margin-top:16px">Nearvo &middot; an app by Baker Ventures LLC</p>
+    <p style="margin-top:22px"><a class="cta" href="https://apps.apple.com/us/app/nearvo-daily-couple-question/id6807943816">Download Nearvo on the App Store</a></p>
+    <p class="meta" style="margin-top:14px">iPhone, iOS 16.4 or later. One subscription unlocks both partners.</p>
+    <p class="meta" style="margin-top:12px">Nearvo &middot; an app by Baker Ventures LLC</p>
   </div>
   <h2>What it does</h2>
   <div class="benefit"><b>Answer to unlock.</b>Neither of you can read the other&#x27;s answer until you&#x27;ve written your own, and that rule lives in the database rather than on the screen — so nobody gets to react instead of answer.</div>

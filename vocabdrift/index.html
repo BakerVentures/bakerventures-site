@@ -3,6 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="apple-itunes-app" content="app-id=6816214136">
   <title>Vocabdrift — A Word on Your Lock Screen</title>
   <meta name="description" content="A word and its definition rotate on your iPhone Lock Screen throughout the day. Free, on-device, no account, no network calls.">
   <link rel="canonical" href="https://bakerventuresstudio.com/vocabdrift/">
@@ -49,6 +50,20 @@
            padding: 13px 24px; border-radius: 8px; text-decoration: none; margin: 4px 0; }
     .cta:visited { color: #fff; }
     ol.how li { margin: 10px 0; }
+  
+    .topbar { position: sticky; top: 0; z-index: 20; background: rgba(255,255,255,.96);
+               backdrop-filter: blur(8px); border-bottom: 1px solid #eee;
+               margin: -32px -20px 24px; padding: 12px 20px;
+               display: flex; align-items: center; justify-content: space-between; gap: 12px; }
+    .topbar-brand { font-weight: 800; font-size: 16px; color: #1a1a1a; text-decoration: none; }
+    .topbar-dl { display: inline-block; background: #0A5FCC; color: #fff !important;
+                  font-weight: 700; font-size: 14px; padding: 10px 18px; border-radius: 999px;
+                  text-decoration: none; white-space: nowrap; box-shadow: 0 2px 8px rgba(0,0,0,.12); }
+    .topbar-dl:hover { opacity: .92; }
+    .cta { display: inline-block; background: #0A5FCC; color: #fff !important; font-weight: 700;
+            font-size: 18px; padding: 16px 30px; border-radius: 12px; text-decoration: none;
+            margin: 6px 0; box-shadow: 0 4px 14px rgba(0,0,0,.14); }
+    .cta:hover { opacity: .92; }
   </style>
   <script type="application/ld+json">
 {
@@ -143,6 +158,8 @@
 </script>
 </head>
 <body>
+  <div class="topbar"><a class="topbar-brand" href="/vocabdrift/">Vocabdrift</a><a class="topbar-dl" href="https://apps.apple.com/us/app/vocabdrift-vocabulary-builder/id6816214136">Download on the App Store</a></div>
+
   <div class="hero">
     <h1>A word on your Lock Screen.</h1>
     <p class="sub">Vocabdrift puts a word and a short definition where you already look, rotating on a schedule you set. No app to open, no feed to scroll.</p>

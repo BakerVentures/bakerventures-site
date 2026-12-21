@@ -3,6 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="apple-itunes-app" content="app-id=6816322811">
   <title>Hatch Window — Fly Fishing Conditions, Solunar &amp; Hatch Guide</title>
   <meta name="description" content="See solunar feeding windows, weather, and seasonal hatch guidance for your water in one screen, and log what works to plan your next trip.">
   <link rel="canonical" href="https://bakerventuresstudio.com/hatchwindow/">
@@ -49,6 +50,20 @@
     .benefit b { display: block; }
     ol.how { padding-left: 22px; }
     ol.how li { margin: 10px 0; }
+  
+    .topbar { position: sticky; top: 0; z-index: 20; background: rgba(255,255,255,.96);
+               backdrop-filter: blur(8px); border-bottom: 1px solid #eee;
+               margin: -32px -20px 24px; padding: 12px 20px;
+               display: flex; align-items: center; justify-content: space-between; gap: 12px; }
+    .topbar-brand { font-weight: 800; font-size: 16px; color: #1a1a1a; text-decoration: none; }
+    .topbar-dl { display: inline-block; background: #1F6F5C; color: #fff !important;
+                  font-weight: 700; font-size: 14px; padding: 10px 18px; border-radius: 999px;
+                  text-decoration: none; white-space: nowrap; box-shadow: 0 2px 8px rgba(0,0,0,.12); }
+    .topbar-dl:hover { opacity: .92; }
+    .cta { display: inline-block; background: #1F6F5C; color: #fff !important; font-weight: 700;
+            font-size: 18px; padding: 16px 30px; border-radius: 12px; text-decoration: none;
+            margin: 6px 0; box-shadow: 0 4px 14px rgba(0,0,0,.14); }
+    .cta:hover { opacity: .92; }
   </style>
   <script type="application/ld+json">
 {
@@ -128,6 +143,8 @@
 </script>
 </head>
 <body>
+  <div class="topbar"><a class="topbar-brand" href="/hatchwindow/">Hatch Window</a><a class="topbar-dl" href="https://apps.apple.com/us/app/hatch-window/id6816322811">Download on the App Store</a></div>
+
   <div class="hero">
     <h1>Know when to fish, and what to tie on.</h1>
     <p class="sub">Hatch Window pulls the conditions that matter — solunar peaks, weather, and seasonal hatches — into one screen so you plan the day around when fish actually move.</p>

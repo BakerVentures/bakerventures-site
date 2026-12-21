@@ -3,6 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="apple-itunes-app" content="app-id=6816274152">
   <title>FlipStage: Your notes. Their slide.</title>
   <meta name="description" content="Stand your iPhone between you and one other person. They see the slide, turned around to read upright from their side. You see your speaker notes and a timer. Free, on-device, no account.">
   <link rel="canonical" href="https://bakerventuresstudio.com/flipstage/">
@@ -47,6 +48,20 @@
     .cta { display: inline-block; background: #A85A2C; color: #fff; font-weight: 700;
            padding: 13px 24px; border-radius: 8px; text-decoration: none; margin: 4px 0; }
     .cta:visited { color: #fff; }
+  
+    .topbar { position: sticky; top: 0; z-index: 20; background: rgba(255,255,255,.96);
+               backdrop-filter: blur(8px); border-bottom: 1px solid #eee;
+               margin: -32px -20px 24px; padding: 12px 20px;
+               display: flex; align-items: center; justify-content: space-between; gap: 12px; }
+    .topbar-brand { font-weight: 800; font-size: 16px; color: #1a1a1a; text-decoration: none; }
+    .topbar-dl { display: inline-block; background: #A85A2C; color: #fff !important;
+                  font-weight: 700; font-size: 14px; padding: 10px 18px; border-radius: 999px;
+                  text-decoration: none; white-space: nowrap; box-shadow: 0 2px 8px rgba(0,0,0,.12); }
+    .topbar-dl:hover { opacity: .92; }
+    .cta { display: inline-block; background: #A85A2C; color: #fff !important; font-weight: 700;
+            font-size: 18px; padding: 16px 30px; border-radius: 12px; text-decoration: none;
+            margin: 6px 0; box-shadow: 0 4px 14px rgba(0,0,0,.14); }
+    .cta:hover { opacity: .92; }
   </style>
   <script type="application/ld+json">
 {
@@ -139,6 +154,8 @@
   </script>
 </head>
 <body>
+  <div class="topbar"><a class="topbar-brand" href="/flipstage/">FlipStage</a><a class="topbar-dl" href="https://apps.apple.com/us/app/flipstage-present-two-sided/id6816274152">Download on the App Store</a></div>
+
   <div class="hero">
     <h1>Your notes. Their slide.</h1>
     <p class="sub">Stand your iPhone between you and one other person. They see the slide, turned around so it reads upright from their side. You see your speaker notes and a timer.</p>
