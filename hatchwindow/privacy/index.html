@@ -3,79 +3,24 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Privacy Policy &mdash; Hatch Window</title>
-  <meta name="description" content="Hatch Window's privacy policy: a fly-fishing conditions and catch-log app from Baker Ventures LLC. No account and nothing sent to us; your catch log and spots are in your own iCloud backup.">
-  <link rel="canonical" href="https://bakerventuresstudio.com/hatchwindow/privacy/">
-  <meta name="robots" content="index,follow">
+  <title>Privacy Policy — Hatch Window / Fly Fishing Report — Baker Ventures LLC</title>
+  <link rel="canonical" href="https://hatchwindow.rsbbaker.workers.dev/privacy">
+  <meta name="robots" content="noindex,follow">
+  <meta http-equiv="refresh" content="0; url=https://hatchwindow.rsbbaker.workers.dev/privacy">
   <style>
-    :root { color-scheme: light; }
-    body { max-width: 760px; margin: 0 auto; padding: 32px 20px 80px;
+    body { max-width: 640px; margin: 0 auto; padding: 64px 20px;
            font: 16px/1.65 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
            color: #1a1a1a; background: #fff; }
-    h1 { font-size: 28px; margin: 0 0 4px; line-height: 1.25; }
-    h2 { font-size: 20px; margin: 36px 0 10px; border-bottom: 1px solid #eee; padding-bottom: 6px; }
-    h3 { font-size: 16px; margin: 24px 0 8px; }
+    a { color: #5B4B9E; font-weight: 700; }
     p { margin: 12px 0; }
-    ul { margin: 12px 0; padding-left: 22px; }
-    li { margin: 6px 0; }
-    .meta { color: #666; font-size: 14px; margin: 0 0 24px; }
-    a { color: #1F6F5C; }
-    hr { border: none; border-top: 1px solid #eee; margin: 28px 0; }
-    table { width: 100%; border-collapse: collapse; margin: 16px 0; font-size: 15px; }
-    th, td { text-align: left; padding: 8px 10px; border-bottom: 1px solid #eee; vertical-align: top; }
-    th { font-weight: 700; }
-    code { background: #f5f5f5; padding: 1px 5px; border-radius: 4px; font-size: 0.92em; }
-    strong { font-weight: 700; }
-    footer { margin-top: 56px; padding-top: 16px; border-top: 1px solid #eee; color: #888; font-size: 13px; }
-    footer a { color: #888; }
+    .meta { color: #666; font-size: 14px; }
   </style>
 </head>
 <body>
-  <h1>Privacy Policy for Hatch Window</h1>
-  <p class="meta"><strong>Last updated:</strong> October 14, 2026</p>
-  <p>Hatch Window is a fly-fishing conditions and catch-log app published by <strong>Baker Ventures LLC</strong>. This policy explains what the app does with your data. It is written to match exactly what the app does.</p>
-  <hr>
-  <h2>1. What we collect, how, and what it is used for</h2>
-  <p>This app does not collect or transmit personal data to us. There is no account, no sign-in, and no analytics or advertising SDK of any kind. We receive nothing from this app, and there is no server of ours for it to send anything to.</p>
-  <hr>
-  <h2>2. Where your data lives</h2>
-  <p>Everything you add (custom spots, catch and outing log entries, app settings) is stored in a local database on your device, is used solely to show it back to you inside the app, and is not uploaded to us. Deleting the app clears that database from the device, and there is no account or server copy of ours to also remove &mdash; but see &ldquo;Your catch log is in your own device backup&rdquo; below, because your own backup is a separate copy that deleting the app does not touch.</p>
-  <p>The one exception is described in full in Section 3: to show current conditions, the app sends a river site number or a spot&rsquo;s coordinates &mdash; including the coordinates of a spot you added yourself &mdash; to two public data services. Your notes, catches and settings are never part of those requests.</p>
-  <h3>Your catch log is in your own device backup</h3>
-  <p>Two different things are worth stating separately, because one blanket sentence about your data would get one of them wrong.</p>
-  <p><strong>What the app sends:</strong> nothing to us, ever, and nothing but a river site number or a pair of coordinates to the two public services named in Section 3. Your spots&rsquo; names, your catches, your notes and your settings are never sent anywhere by this app.</p>
-  <p><strong>What your device backup holds:</strong> all of it. iOS backs up an app&rsquo;s local files to iCloud by default, and Hatch Window&rsquo;s database goes into the backup whole &mdash; the app does nothing to hold any of it back. If iCloud Backup is on, your custom spots &mdash; including their coordinates &mdash; your catch and outing log, and your settings are in your iCloud backup. Measured on a running build rather than assumed: the directory holding the database was checked, and nothing marks it to be held back.</p>
-  <p>That backup is in your Apple account, not ours: it is encrypted, we have no access to it, and we cannot read it. We still hold no copy of your data. We left the data in the backup deliberately, because a season&rsquo;s worth of spots and outings is exactly the thing a lost phone should not take with it. If you would rather it were not there, you can turn Hatch Window off under Settings &rarr; your name &rarr; iCloud &rarr; Manage Account Storage &rarr; Backups.</p>
-  <hr>
-  <h2>3. Network requests this app makes</h2>
-  <p>To show current conditions, the app requests public, non-personal data directly from two free government/public services over HTTPS:</p>
-  <ul>
-    <li><strong>U.S. Geological Survey</strong> (usgs.gov) &mdash; streamflow and gauge height for a river site number, from the USGS public water data service. USGS is retiring its older water-services host and moving to a replacement, so which USGS endpoint this app calls depends on the app version you are running &mdash; but the recipient, the request, and the single river site number sent are identical either way.</li>
-    <li><strong>Open-Meteo</strong> (open-meteo.com) &mdash; current weather for a latitude/longitude.</li>
-  </ul>
-  <p>These requests send only the river site number or coordinates needed to answer the request &mdash; never your name, device identifier, location history, or any other personal information. We don&rsquo;t control what each service&rsquo;s own infrastructure logs (for example, your IP address, as with any web request); neither service receives anything from us to associate that with an identity.</p>
-  <hr>
-  <h2>4. Who we share your data with</h2>
-  <p><strong>No one.</strong> The app does not track you and does not share data with third parties for advertising or any other purpose, because it does not collect any data to share. The two public services named in Section 3 receive only a river site number or a pair of coordinates &mdash; no personal information of any kind &mdash; so there is no user data held by a third party whose protection we would need to confirm. If a future version ever sends personal data to a provider, this policy will name that provider and state that it is contractually bound to protect your data to at least the standard set out here, and will be updated before that version ships.</p>
-  <hr>
-  <h2>5. Data retention, deletion, and withdrawing consent</h2>
-  <ul>
-    <li><strong>Retention.</strong> Your spots, log entries, and settings remain on your device until you delete them, and in your own device backup for as long as you keep that backup. Baker Ventures LLC holds no copy and has no retention period of its own.</li>
-    <li><strong>Deletion.</strong> Delete individual entries in the app, or delete the app to remove everything it stored on the device. There is no account to close and no company-held record to request the deletion of. A backup taken earlier can still hold the data until you delete that backup too.</li>
-    <li><strong>Withdrawing consent.</strong> Because no personal data is collected or transmitted, there is no ongoing processing by us to withdraw consent for.</li>
-  </ul>
-  <hr>
-  <h2>6. Children</h2>
-  <p>Because the app collects no personal data from anyone, this applies equally to users of any age.</p>
-  <hr>
-  <h2>7. Changes to this policy</h2>
-  <p>If what this app collects or contacts ever changes, this page will be updated first, in the same app update that makes the change.</p>
-  <hr>
-  <h2>8. Contact</h2>
-  <ul>
-    <li><strong>Email:</strong> <a href="mailto:rsb.baker+hatchwindow@gmail.com">rsb.baker+hatchwindow@gmail.com</a></li>
-    <li><strong>Operator:</strong> Baker Ventures LLC, Logan, Utah, USA</li>
-  </ul>
-  <footer>&copy; Baker Ventures LLC &middot; <a href="mailto:support@bakerventuresstudio.com">support@bakerventuresstudio.com</a> &middot; <a href="../">Hatch Window</a> &middot; <a href="../support/">Support</a></footer>
+  <h1>The privacy policy has one address</h1>
+  <p>The privacy policy for this app, listed on the App Store as Hatch Window or Fly Fishing Report (App Store ID 6816322811), is kept in one place so it always matches the app.</p>
+  <p><a href="https://hatchwindow.rsbbaker.workers.dev/privacy">Read the privacy policy</a></p>
+  <p class="meta">An app by Baker Ventures LLC. If you are not redirected automatically, use the link above. Questions: <a href="mailto:rsb.baker+hatchwindow@gmail.com">rsb.baker+hatchwindow@gmail.com</a></p>
+  <script>location.replace("https://hatchwindow.rsbbaker.workers.dev/privacy");</script>
 </body>
 </html>
