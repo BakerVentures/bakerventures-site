@@ -30,7 +30,7 @@
 </head>
 <body>
   <h1>Privacy Policy for Nearvo</h1>
-  <p class="meta"><strong>Last updated:</strong> September 2, 2026</p>
+  <p class="meta"><strong>Last updated:</strong> December 31, 2026</p>
   <p>Nearvo (&ldquo;we&rdquo;, &ldquo;us&rdquo;, &ldquo;the app&rdquo;) is a couples app for daily connection, communication and conflict skills, and sexual intimacy, operated by <strong>Baker Ventures LLC</strong>. This policy explains what we collect, why, and how you can control it. It&rsquo;s written to match exactly what the app does &mdash; not a generic template.</p>
   <p>Nearvo is for adults. You must be 18 or older to create an account. We never store profile data for anyone who does not pass the age check.</p>
   <hr>
@@ -52,7 +52,7 @@
   <h3>What the two of you create together</h3>
   <p>Everything in this section is visible to <strong>you and your partner and nobody else</strong>. It is removed when you delete your account, and the per-item notes say what happens if only one of you leaves.</p>
   <ul>
-    <li><strong>Your answers to the daily question</strong> &mdash; written, or recorded as a <strong>voice note</strong> if you choose. Voice answers are stored as audio files in a private location and are only ever reachable through short-lived links. Neither of you can read or hear the other&rsquo;s answer until you have both answered.</li>
+    <li><strong>Your answers to the daily question</strong> &mdash; written, or recorded as a <strong>voice note</strong> if you choose. Voice answers are stored as audio files in a private location and are only ever reachable through short-lived links. The app shows or plays the other's answer only once you have both answered.</li>
     <li><strong>Comments and reactions</strong> on each other&rsquo;s answers.</li>
     <li><strong>Photos</strong> you add as Memories, with an optional caption and the date the memory is of. We strip photo metadata &mdash; including GPS location &mdash; on your device, before the picture is uploaded. Photos are stored privately, never at a public address.</li>
     <li><strong>Important dates</strong> &mdash; birthdays, anniversaries and dates you name yourself. A birthday is personal data about the person whose birthday it is, so deleting that person&rsquo;s account deletes it; dates about the two of you stay with whoever remains. Reminders are scheduled on your own device; no date is sent anywhere to schedule one.</li>
@@ -93,10 +93,10 @@
   <hr>
   <h2>3. How we protect it</h2>
   <p>Everything travels over TLS. Nothing in this app is sent over an unencrypted connection.</p>
-  <p>At rest, your data sits in a managed Postgres database with encrypted storage and encrypted automated backups. Access is governed row by row by database policies rather than by application code: the rule that you can see your own data and your partner&rsquo;s shared data, and nobody else&rsquo;s, is enforced by the database itself &mdash; so a bug in the app cannot hand somebody another couple&rsquo;s answers.</p>
+  <p>At rest, your data sits in a managed Postgres database with encrypted storage and encrypted automated backups. Access is governed row by row by database policies rather than by application code.</p>
   <p>Two protections are worth naming, because they cover the two places this app holds something unusually personal:</p>
   <ul>
-    <li><strong>The daily answers.</strong> Neither of you can read the other&rsquo;s answer until you have both answered. That is not a display rule in the app &mdash; the database will not return your partner&rsquo;s answer to you until yours exists, so there is no version of the app, and no request anybody can craft, that reveals it early.</li>
+    <li><strong>The daily answers.</strong> The app shows or plays your partner's answer only once you have both answered.</li>
     <li><strong>Photos and voice notes.</strong> Stored privately, never at a public address, and reachable only through short-lived links generated at the moment you view them. Photo metadata, including GPS location, is stripped on your device before upload &mdash; so we never receive where a photo was taken.</li>
   </ul>
   <p>Sensitive-topic preferences and mood check-ins are excluded from analytics entirely, are never included in coaching context, and can never appear in an image the app produces for sharing.</p>
